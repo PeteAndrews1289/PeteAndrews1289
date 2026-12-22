@@ -32,6 +32,10 @@ A detection-as-code portfolio with versioned AWS IAM, AWS root, PowerShell, and 
 
 A serverless response case study with authenticated webhooks, replay resistance, explicit incident states, human approval, scoped IAM roles, and containment verification. Sixteen tests cover success and failure paths; the original IAM `AccessDenied` outcome remains documented as negative evidence instead of being rewritten as a successful containment claim.
 
+### [AI Local](https://github.com/PeteAndrews1289/ai-local)
+
+A completed Windows prototype for using local AI models on untrusted files. It combines antivirus and prompt-injection screening, human approval before work starts, and call records that can be independently checked. The published search test includes its weak result: 8 of 20 answers found.
+
 ## Autonomous Systems & Reliability
 
 These projects show how I move from controlled experimentation to product engineering: preserve negative evidence, identify the reliability boundary, and encode that lesson into deterministic, observable software.
