@@ -2,11 +2,11 @@
 
 **I build AI agents, mobile apps and security tools, then test whether they do what they claim.**
 
-I founded [MyFitPlate](https://apps.apple.com/us/app/myfitplate-macro-tracker/id6740922831), a nutrition and training app on the App Store. I have a master's in cyber and information security, and I'm first author of an IEEE paper on mobile app privacy.
+I'm the lead iOS developer of [MyFitPlate](https://apps.apple.com/us/app/myfitplate-macro-tracker/id6740922831), a nutrition and training app on the App Store. I have a master's in cyber and information security, and I'm first author of an IEEE paper on mobile app privacy.
 
 [LinkedIn](https://www.linkedin.com/in/petertandrewsjr) · [App Store](https://apps.apple.com/us/app/myfitplate-macro-tracker/id6740922831) · [IEEE paper](https://doi.org/10.1109/SoutheastCon63549.2026.11476248)
 
-**Open to roles in applied AI, application and mobile security, and security operations.**
+**Open to roles in applied AI, iOS, and application and mobile security.**
 
 ## Featured work
 
@@ -35,7 +35,8 @@ I founded [MyFitPlate](https://apps.apple.com/us/app/myfitplate-macro-tracker/id
 
 | Area | Project | What it is |
 | --- | --- | --- |
-| **AI** | [Pokémon Red Completion Agent](https://github.com/PeteAndrews1289/pokemon-red-completion-agent) | A local player that has reached the Hall of Fame with no language model calls, though its runs still needed outside help |
+| **AI** | [Study Plan](https://github.com/PeteAndrews1289/study-plan) | A Codex skill that builds a study workbook and picks the next exercise from how you did on the last one |
+| | [Pokémon Red Completion Agent](https://github.com/PeteAndrews1289/pokemon-red-completion-agent) | A local player that has reached the Hall of Fame with no language model calls, though its runs still needed outside help |
 | | [AI Local](https://github.com/PeteAndrews1289/ai-local) | Letting local AI models work on files without trusting either |
 | | [Dungeon Apprentice](https://github.com/PeteAndrews1289/dungeon-apprentice) | A reinforcement learning study, and the [Godot game](https://github.com/PeteAndrews1289/dungeon-apprentice-game) it led to |
 | **App security** | [Mobile Audit](https://github.com/PeteAndrews1289/mobile-audit) | An iPhone app and scanner for researching app privacy and security |
